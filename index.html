@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pravāsa — Discover Hidden India</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="tourism.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="brand">Pravasa</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#Hotels">Hotels</a>
+        <a href="#contact">Contact</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Discover Hidden India</h1>
+        <p>Authentic local experiences, culture, food, and trails curated for you.</p>
+        <form id="searchForm" class="search">
+          <input id="q" type="text" placeholder="Search places, food, treks..." />
+          <select id="state">
+            <option value="">All States</option>
+            <option>Kashmir</option>
+            <option>Ladakh</option>
+            <option>Delhi</option>
+            <option>Sikkim</option>
+            <option >Prayagraj</option>
+            <option>Meghalaya</option>
+            <option>Kerela</option>
+            <option>Andaman</option>
+            <option>Goa</option>
+            <option>Agra</option>
+            <option >Varanasi</option>
+            <option>Jaisalmer</option>
+            <option>Rann of Kutch</option>
+            <option>Aurangabad</option>
+            <option>Sunderbens</option>
+            <option>Hampi</option>
+            <option >Mysore</option>
+            <option>Kaziranga</option>
+            <option>Rishikesh</option>
+            <option>Jaipur</option>
+            <option>Amritsar</option>
+            <option>Lambasingi</option>
+            <option >Shimla</option>
+            <option>Shillong</option>
+              <option>Imphal</option>
+            <option>Dimapur</option>
+            <option>Udaipur</option>
+            <option>Spiti Valley</option>
+            <option>Ranthambore</option>
+            <option >Junagadh</option>
+            <option>Jim Corbett National Park</option>
+            
+
+          </select>
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="explore" class="section">
+      <div class="container">
+        <h2>Explore Destinations</h2>
+        <div id="destGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="experiences" class="section alt">
+      <div class="container">
+        <h2>Curated Experiences</h2>
+        <div id="expGrid" class="grid"></div>
+      </div>
+    </section>
+    <section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title">Plan Your Trip</h2>
+    <form id="contactForm" class="card form">
+      <div class="row">
+        <div class="form-group">
+          <input name="name" type="text" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input name="email" type="email" placeholder="Email Address" required />
+        </div>
+      </div>
+      <div class="row">
+        <div class="form-group">
+          <input name="destination" type="text" placeholder="Destination" required />
+        </div>
+        <div class="form-group">
+          <input name="date" type="date" required />
+        </div>
+      </div>
+      <div class="form-group full-width">
+        <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+      </div>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+</section>
+
+<!-- thisis ssiss -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Plan your trip</h2>
+        <form id="contactForm" class="card form">
+          <div class="row">
+            <input name="name" placeholder="Your Name" required />
+            <input name="email" type="email" placeholder="Email" required />
+          </div>
+<!-- ashdk -->
+          <div class="row">
+            <input name="destination" placeholder="Desired Destination" />
+            <select name="budget">
+              <option value="">Budget</option>
+              <option>₹5k–₹10k</option>
+              <option>₹10k–₹20k</option>
+              <option>₹20k+</option>
+            </select>
+          </div>
+          <textarea name="notes" rows="4" placeholder="Tell us what you’re looking for..."></textarea>
+          <button type="submit">Request Itinerary</button>
+          <p id="contactMsg" class="muted"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Pravāsa</div>
+      <div class="links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="tourism.js"></script>
+</body>
+</html>
